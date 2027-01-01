@@ -1,6 +1,6 @@
 # ABAP AI Bridge: Installation with ABAP Cloud only
 
-The parts of the [ABAP AI Bridge](https://github.com/abap-ai-bridge/ai-bridge-base) that are written in ABAP Cloud, without any Standard ABAP. This repository holds only the [description](installer/installation-descriptor.json) for the [abapgit-installation-kit](https://github.com/brandeis-consulting/abapgit-installation-kit), no ABAP code.
+The parts of the [ABAP AI Bridge](https://github.com/abap-ai-bridge/ai-bridge) that are written in ABAP Cloud, without any Standard ABAP. This repository holds only the [description](installer/installation-descriptor.json) for the [abapgit-installation-kit](https://github.com/brandeis-consulting/abapgit-installation-kit), no ABAP code.
 
 **Status: nothing of this has ever been installed or run in a cloud system.** The code is checked against ABAP Cloud with abaplint only. In development, not for production.
 
@@ -35,7 +35,7 @@ Connect the four repositories one after another with abapGit in ADT, in the orde
 
 Then continue with the [apps](https://github.com/abap-ai-bridge/ai-bridge-fiori#app-for-tools-and-access-points) and the [HTTP entry point](https://github.com/abap-ai-bridge/ai-bridge-fiori#http-entry-point).
 
-Demos and the tools for test users are not part of it, because they do not belong in a productive system. See [all repositories](https://github.com/abap-ai-bridge/ai-bridge-base#repositories).
+Demos and the tools for test users are not part of it, because they do not belong in a productive system. See [all repositories](https://github.com/abap-ai-bridge/ai-bridge#all-repositories).
 
 ## License
 
